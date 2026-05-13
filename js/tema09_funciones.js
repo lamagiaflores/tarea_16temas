@@ -1,3 +1,4 @@
 // tema09_funciones.js
-
-console.log('Archivo tema09_funciones.js listo');
+document.getElementById("mi Elemento").innerHTML = "Nuevo Texto";
+//Ejemplo2*/ 
+document.getElementById("mi Elemento").style.color = "red";
